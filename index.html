@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>datanet — HTAP Database for Mixed Workloads</title>
+  <meta name="description" content="datanet is an HTAP database built for OLTP and OLAP on one engine—with row store, column store, inverted, vector, and geospatial indexes, plus real-time ETL." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">datanet</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#htap">Product</a>
+      <a href="#engines">Engines</a>
+      <a href="#etl">Realtime</a>
+      <a href="#cta" class="nav-cta">Get started</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-visual" aria-hidden="true">
+        <svg class="hero-plane" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" role="img">
+          <defs>
+            <linearGradient id="planeFill" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#d9ebe5" />
+              <stop offset="42%" stop-color="#c8daf0" />
+              <stop offset="100%" stop-color="#e7eef6" />
+            </linearGradient>
+            <linearGradient id="nodeFill" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#0d9488" />
+              <stop offset="100%" stop-color="#0f766e" />
+            </linearGradient>
+            <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="28" />
+            </filter>
+            <linearGradient id="fadeBottom" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="55%" stop-color="#f7f9fc" stop-opacity="0" />
+              <stop offset="100%" stop-color="#f7f9fc" stop-opacity="0.92" />
+            </linearGradient>
+          </defs>
+
+          <rect width="1440" height="900" fill="url(#planeFill)" />
+          <ellipse cx="1180" cy="160" rx="260" ry="140" fill="#9fd5c8" opacity="0.32" filter="url(#softBlur)" />
+          <ellipse cx="220" cy="700" rx="280" ry="160" fill="#9bb7d8" opacity="0.28" filter="url(#softBlur)" />
+          <ellipse cx="760" cy="380" rx="320" ry="180" fill="#b7cfe6" opacity="0.22" filter="url(#softBlur)" />
+
+          <g class="mesh" stroke="#1e3a4c" stroke-opacity="0.16" fill="none" stroke-width="1.6">
+            <path d="M120 620 L280 390 L480 460 L680 220 L940 300 L1180 180 L1320 260" />
+            <path d="M180 760 L360 560 L560 650 L820 470 L1080 560 L1280 480" />
+            <path d="M280 390 L360 560 L480 460 L560 650 L680 220 L820 470 L940 300 L1080 560 L1180 180 L1280 480" />
+            <path d="M120 620 L180 760" />
+            <path d="M1320 260 L1280 480" />
+            <path d="M480 460 L680 220" />
+          </g>
+
+          <g class="nodes" fill="url(#nodeFill)">
+            <circle class="pulse" cx="120" cy="620" r="11" />
+            <circle class="pulse delay-1" cx="280" cy="390" r="13" />
+            <circle class="pulse delay-2" cx="480" cy="460" r="10" />
+            <circle class="pulse delay-3" cx="680" cy="220" r="15" />
+            <circle class="pulse delay-1" cx="940" cy="300" r="12" />
+            <circle class="pulse delay-2" cx="1180" cy="180" r="11" />
+            <circle class="pulse delay-3" cx="1320" cy="260" r="9" />
+            <circle class="pulse" cx="180" cy="760" r="9" />
+            <circle class="pulse delay-1" cx="360" cy="560" r="11" />
+            <circle class="pulse delay-2" cx="560" cy="650" r="12" />
+            <circle class="pulse delay-3" cx="820" cy="470" r="14" />
+            <circle class="pulse" cx="1080" cy="560" r="11" />
+            <circle class="pulse delay-1" cx="1280" cy="480" r="10" />
+          </g>
+
+          <rect width="1440" height="900" fill="url(#fadeBottom)" />
+        </svg>
+      </div>
+
+      <div class="hero-copy">
+        <p class="brand-mark">datanet</p>
+        <h1 id="hero-heading">One database for transactions and analytics</h1>
+        <p class="hero-lede">
+          An HTAP engine that runs OLTP and OLAP together—row store, column store, and specialized indexes for search, vectors, and geospatial data, with real-time ETL built in.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cta">Request a demo</a>
+          <a class="btn btn-secondary" href="#engines">Explore the engines</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="htap" class="section section-htap reveal">
+      <div class="section-inner">
+        <h2>Built for mixed workloads, not bolted-on analytics</h2>
+        <p class="section-lede">
+          datanet keeps transactional writes and analytical queries on the same data plane—so you ship faster without syncing warehouses overnight.
+        </p>
+        <div class="workload-split">
+          <article>
+            <h3>OLTP that stays fast</h3>
+            <p>Low-latency point lookups and high-concurrency writes on a row-oriented path designed for operational systems.</p>
+          </article>
+          <article>
+            <h3>OLAP without a second system</h3>
+            <p>Columnar scans and aggregations run against fresh data, so dashboards and ad-hoc analysis stay consistent with production.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="engines" class="section section-engines reveal">
+      <div class="section-inner">
+        <h2>Storage and indexes for every access pattern</h2>
+        <p class="section-lede">
+          Choose the right physical layout for each workload—without leaving the database.
+        </p>
+        <ul class="engine-list">
+          <li>
+            <span class="engine-name">Row store</span>
+            <span class="engine-desc">Transactional reads and writes with predictable latency for operational apps.</span>
+          </li>
+          <li>
+            <span class="engine-name">Column store</span>
+            <span class="engine-desc">Compressed columnar scans for analytics, reporting, and large aggregations.</span>
+          </li>
+          <li>
+            <span class="engine-name">Inverted index</span>
+            <span class="engine-desc">Full-text and keyword search over structured and semi-structured data.</span>
+          </li>
+          <li>
+            <span class="engine-name">Vector index</span>
+            <span class="engine-desc">Similarity search for embeddings, recommendations, and AI retrieval pipelines.</span>
+          </li>
+          <li>
+            <span class="engine-name">Geospatial index</span>
+            <span class="engine-desc">Location queries, distance filters, and geo-aware analytics at query time.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="etl" class="section section-etl reveal">
+      <div class="section-inner etl-layout">
+        <div class="etl-copy">
+          <h2>Real-time compute and ETL in the path</h2>
+          <p class="section-lede">
+            Ingest, transform, and serve continuously—so pipelines stay current as events arrive, not hours later.
+          </p>
+          <ul class="etl-points">
+            <li>Stream-friendly ingestion with continuous transforms</li>
+            <li>Materialized results ready for both apps and analytics</li>
+            <li>One platform from event to query—no fragile glue jobs</li>
+          </ul>
+        </div>
+        <div class="etl-visual" aria-hidden="true">
+          <div class="flow-track">
+            <div class="flow-step"><span>Events</span></div>
+            <div class="flow-line"></div>
+            <div class="flow-step"><span>Transform</span></div>
+            <div class="flow-line"></div>
+            <div class="flow-step accent"><span>Serve</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cta" class="section section-cta reveal">
+      <div class="section-inner cta-inner">
+        <h2>Run your next workload on datanet</h2>
+        <p class="section-lede">
+          See how HTAP, multi-model indexes, and real-time ETL come together in one engine.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:hello@datanet.dev">Talk to us</a>
+          <a class="btn btn-secondary" href="#engines">View capabilities</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand" href="/">datanet</a>
+      <p>HTAP database for mixed OLTP and OLAP workloads.</p>
+      <p class="copyright">&copy; <span id="year"></span> datanet. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
